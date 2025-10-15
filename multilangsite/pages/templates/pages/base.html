@@ -1,0 +1,36 @@
+{% load i18n %}
+<!DOCTYPE html>
+<html lang="{{ LANGUAGE_CODE }}">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}MultiLang Site{% endblock %}</title>
+</head>
+<body>
+    {% get_current_language as LANGUAGE_CODE %}
+
+    <nav>
+        <a href="/{{ LANGUAGE_CODE }}/">{% trans "Home" %}</a> |
+        <a href="/{{ LANGUAGE_CODE }}/about/">{% trans "About" %}</a> |
+        <a href="/{{ LANGUAGE_CODE }}/contact/">{% trans "Contact" %}</a>
+    </nav>
+
+    <form action="{% url 'set_language' %}" method="post">
+        {% csrf_token %}
+        {% get_available_languages as LANGUAGES %}
+        <select name="language">
+            {% for lang in LANGUAGES %}
+                <option value="{{ lang.0 }}" {% if lang.0 == LANGUAGE_CODE %}selected{% endif %}>
+                    {{ lang.1 }}
+                </option>
+            {% endfor %}
+        </select>
+        <input type="submit" value="{% trans 'Change language' %}">
+    </form>
+
+    <h1>{% trans "Home" %}</h1>
+
+    <hr>
+
+    {% block content %}{% endblock %}
+</body>
+</html>

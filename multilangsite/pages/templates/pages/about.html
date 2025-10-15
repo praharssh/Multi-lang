@@ -1,0 +1,8 @@
+{% extends "pages/base.html" %}
+{% load i18n %}
+{% block title %}{% trans "About" %}{% endblock %}
+{% block content %}
+<h1>{% trans "About this site" %}</h1>
+<p>{% trans "This site demonstrates how to use Django's i18n and l10n features." %}</p>
+<p>{% trans "Hello" %}, {{ username }}</p>
+{% endblock %}

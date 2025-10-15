@@ -1,0 +1,8 @@
+{% extends "pages/base.html" %}
+{% load i18n %}
+{% block title %}{% trans "Contact" %}{% endblock %}
+{% block content %}
+<h1>{% trans "Contact Us" %}</h1>
+<p>{% trans "If you have questions, please contact our support team." %}</p>
+<p>{% trans "Thank you" %}, {{ username }}!</p>
+{% endblock %}

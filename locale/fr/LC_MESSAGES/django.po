@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-14 11:15+0530\n"
+"PO-Revision-Date: 2025-10-14 12:00+0530\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: French <LL@li.org>\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+#: .\multilangsite\pages\templates\pages\about.html:3
+#: .\multilangsite\pages\templates\pages\base.html:13
+msgid "About"
+msgstr "À propos"
+
+#: .\multilangsite\pages\templates\pages\about.html:5
+msgid "About this site"
+msgstr "À propos de ce site"
+
+#: .\multilangsite\pages\templates\pages\about.html:6
+msgid "This site demonstrates how to use Django's i18n and l10n features."
+msgstr "Ce site montre comment utiliser les fonctionnalités i18n et l10n de Django."
+
+#: .\multilangsite\pages\templates\pages\about.html:7
+msgid "Hello"
+msgstr "Bonjour"
+
+#: .\multilangsite\pages\templates\pages\base.html:12
+#: .\multilangsite\pages\templates\pages\base.html:30
+#: .\multilangsite\pages\templates\pages\home.html:4
+msgid "Home"
+msgstr "Accueil"
+
+#: .\multilangsite\pages\templates\pages\base.html:14
+#: .\multilangsite\pages\templates\pages\contact.html:3
+msgid "Contact"
+msgstr "Contact"
+
+#: .\multilangsite\pages\templates\pages\base.html:27
+msgid "Change language"
+msgstr "Changer de langue"
+
+#: .\multilangsite\pages\templates\pages\contact.html:5
+msgid "Contact Us"
+msgstr "Contactez-nous"
+
+#: .\multilangsite\pages\templates\pages\contact.html:6
+msgid "If you have questions, please contact our support team."
+msgstr "Si vous avez des questions, veuillez contacter notre équipe d'assistance."
+
+#: .\multilangsite\pages\templates\pages\contact.html:7
+msgid "Thank you"
+msgstr "Merci"
+
+#: .\multilangsite\pages\templates\pages\home.html:7
+msgctxt "page-title"
+msgid "Homeeeee"
+msgstr "TESTING"
+
+#: .\multilangsite\pages\templates\pages\home.html:8
+#, python-format
+msgid "Welcome, %(username)s!"
+msgstr "Bienvenue, %(username)s!"
+
+#: .\multilangsite\pages\templates\pages\home.html:10
+msgid "This is the home page of your multilingual Django site."
+msgstr "Ceci est la page d'accueil de votre site Django multilingue."
+
+#: .\multilangsite\pages\templates\pages\home.html:7
+msgid "Welcome Section"
+msgstr "Section de bienvenue"
+

@@ -1,0 +1,16 @@
+{% extends "pages/base.html" %}
+{% load i18n %}
+
+{% block title %}{% trans "Home" %}{% endblock %}
+
+{% block content %}
+<h1>
+    {% trans "Welcome Section" %}
+</h1>
+
+<h2>
+    {% blocktrans with username=username %}Welcome, {{ username }}!{% endblocktrans %}
+</h2>
+
+<p>{% blocktrans %}This is the home page of your multilingual Django site.{% endblocktrans %}</p>
+{% endblock %}
